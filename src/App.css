@@ -1,0 +1,253 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+.main-content {
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 30px;
+  margin: 0 auto;
+}
+
+.container {
+  width: 100%;
+}
+.container header {
+  width: 100%;
+}
+.container header .navbar {
+  width: 100%;
+  background-color: #fff;
+  padding: 10px 30px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  z-index: 1000;
+  top: 0;
+}
+.container header .navbar .logo {
+  width: 60px;
+  height: 60px;
+}
+.container header .navbar .logo a {
+  width: 100%;
+  height: 100%;
+}
+.container header .navbar .logo a img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.container header .navbar nav {
+  width: auto;
+}
+.container header .navbar nav ul {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.container header .navbar nav ul li {
+  list-style: none;
+}
+.container header .navbar nav ul li a {
+  color: #000;
+  margin: 0 10px;
+  text-decoration: none;
+  text-transform: capitalize;
+}
+.container header .navbar .searchBox {
+  width: auto;
+  position: relative;
+}
+.container header .navbar .searchBox input {
+  background-color: beige;
+  border: none;
+  padding: 10px 12px 10px 40px;
+  border-radius: 5px;
+}
+.container header .navbar .searchBox .searchIcon {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  color: #ccc;
+  width: 20px;
+  height: 20px;
+  transform: translateY(-50%);
+}
+.container header .navbar .right-side {
+  width: auto;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.container header .navbar .right-side a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #222;
+  font-size: 22px;
+  cursor: pointer;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+.container header .navbar .right-side a:hover {
+  color: #ff6a00;
+  transform: translateY(-2px);
+}
+.container header .hero-banner {
+  width: 100%;
+  margin-top: 90px;
+  height: 90vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: url("/src/assets/banner.png") center/cover no-repeat;
+}
+.container header .hero-banner .banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.3));
+  z-index: 1;
+}
+.container header .hero-banner .hero-banner-text {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+  max-width: 600px;
+  padding-left: 80px;
+  text-align: center;
+}
+.container header .hero-banner .hero-banner-text h1 {
+  font-size: 50px;
+  text-transform: capitalize;
+  font-weight: 700;
+  max-width: 500px;
+  margin: 0 auto;
+}
+.container header .hero-banner .hero-banner-text p {
+  margin: 20px 0 30px 0;
+  font-family: "Open Sans", sans-serif;
+}
+.container header .hero-banner .hero-banner-text .hero-btn {
+  background-color: #ff6a00;
+  text-decoration: none;
+  color: #fff;
+  padding: 10px 20px;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: all 0.3s ease-in-out;
+}
+.container header .hero-banner .hero-banner-text .hero-btn:hover {
+  background-color: #fff;
+  color: #000;
+}
+.container .category {
+  width: 100%;
+  margin-top: 50px;
+}
+.container .category h3 {
+  font-size: 30px;
+  text-transform: capitalize;
+  font-weight: 600;
+  margin: 0 0 0 15px;
+}
+.container .category .categories-items {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 40px;
+}
+.container .category .categories-items .categorie-item {
+  width: 33.33%;
+  margin: 0 15px;
+  position: relative;
+  border-radius: 10px;
+}
+.container .category .categories-items .categorie-item::after {
+  content: "";
+  position: absolute;
+  background: rgba(0, 0, 0, 0.65);
+  inset: 0;
+}
+.container .category .categories-items .categorie-item img {
+  width: 100%;
+  height: 300px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  display: block;
+}
+.container .category .categories-items .categorie-item .categorie-content {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  z-index: 2;
+  color: #fff;
+}
+.container .category .categories-items .categorie-item .categorie-content h4 {
+  font-size: 22px;
+  margin-bottom: 8px;
+  text-transform: capitalize;
+}
+.container .category .categories-items .categorie-item .categorie-content a {
+  color: #fff;
+  text-decoration: none;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  font-size: 13px;
+}
+.container .category .categories-items .categorie-item .categorie-content a .arrowIcon {
+  width: 20px;
+  height: 20px;
+  margin-left: 8px;
+}
+.container .limited-edition {
+  width: 100%;
+  margin-top: 150px;
+}
+.container .limited-edition .limited-edition-inner {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.container .limited-edition .limited-edition-inner .limited-edition-text {
+  width: 50%;
+}
+.container .limited-edition .limited-edition-inner .limited-edition-text span {
+  color: blue;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+.container .limited-edition .limited-edition-inner .limited-edition-text h3 {
+  font-size: 35px;
+  max-width: 300px;
+  margin: 15px 0;
+}
+.container .limited-edition .limited-edition-inner .limited-edition-text p {
+  font-size: 17px;
+  line-height: 24px;
+  color: #718294;
+}
+.container .limited-edition .limited-edition-inner .limited-edition-image {
+  width: 50%;
+}
+.container .limited-edition .limited-edition-inner .limited-edition-image img {
+  width: 100%;
+  height: 300px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 12px;
+}/*# sourceMappingURL=App.css.map */
